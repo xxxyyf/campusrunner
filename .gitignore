@@ -1,0 +1,17 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# 编译构建产物
+target/
+node_modules/
+dist/
+
+# 个人配置
+mp-weixin/project.private.config.json
+backend/src/main/resources/application.yml
+
+# 操作系统
+.DS_Store
+Thumbs.db
